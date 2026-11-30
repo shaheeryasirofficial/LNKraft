@@ -1,5 +1,5 @@
 # LNKraft
-
+![Tool Preview](source/lnk.png)
 LNK payload crafter for Windows shortcut-based initial access and execution.  
 Developed by Maverick | Inspired by NorthSec 2026
 
