@@ -133,10 +133,9 @@ The `LinkCLSID` value is fixed across all LNK files and identifies the shell lin
 - Technique 3 (overflow) is broken on Windows 11 24H2+. Test your target OS before use.
 - Technique 6 (Control Panel / DLL) may trigger Defender heuristics depending on the DLL. Stage from a path that blends in.
 - None of these bypass mark-of-the-web enforcement. Delivery method (email attachment, ISO, ZIP with password) matters.
-- LNK files downloaded directly from the internet trigger MOTW on the shortcut itself; wrapping in an ISO or VHD strips it.
 
 ---
 
 ## Disclaimer
 
-This tool is intended for authorised red team engagements, security research, and lab environments. Use against systems without explicit written permission is illegal. The author accepts no liability for misuse.
+This tool is intended for security research, and lab environments. Use against systems without explicit written permission is illegal. The author accepts no liability for misuse.
