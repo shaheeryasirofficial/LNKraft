@@ -511,3 +511,15 @@ The `LinkCLSID` value is fixed across all LNK files and identifies the shell lin
 ## Disclaimer
 
 This tool is intended for security research, and lab environments. Use against systems without explicit written permission is illegal. The author accepts no liability for misuse.
+
+---
+## References
+
+- [Watch the Conference on YouTube](https://youtu.be/FUtaKqnWoR8)
+- [lnk-it-up](https://github.com/wietze/lnk-it-up/)
+- [trust-me-im-a-shortcut](https://www.wietzebeukema.nl/blog/trust-me-im-a-shortcut)
+- [Microsoft Docs — Shell Link](https://learn.microsoft.com/en-us/openspecs/windows_protocols/ms-shllink/747629b3-b5be-452a-8101-b9a2ec49978c)
+
+---
+## Credits
+This tool was inspired by research from [Wieze](https://x.com/wietze).
