@@ -3,6 +3,12 @@
 LNK payload crafter for Windows shortcut-based initial access and execution.  
 Developed by Maverick | Inspired by NorthSec 2026
 
+
+
+https://github.com/user-attachments/assets/8bfdfb55-24b7-457f-a2d9-95921f8b226a
+
+
+
 ---
 
 ## Requirements
